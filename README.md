@@ -6,7 +6,7 @@
 
 # Salut, je suis Frédéric 👋 <sub>· cyclope205</sub>
 
-<a href="https://cyclope205.github.io">🌐 <b>Visiter ma vitrine</b></a>
+<a href="https://cyclope205.github.io"><img src="https://img.shields.io/badge/VISITER%20MA%20VITRINE-18BCF2?style=for-the-badge&logo=home-assistant&logoColor=white" alt="Visiter ma vitrine" height="48"></a>
 
 🇫🇷 Français | 🇬🇧 [English](#english)
 
