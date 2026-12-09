@@ -31,14 +31,7 @@ Je développe des intégrations et cartes personnalisées pour **Home Assistant*
 
 ### 🧩 Mes projets
 
-| Projet | Description | Installer | Documentation |
-|---|---|---|---|
-| **[Suivi Stock Pellet](https://github.com/cyclope205/suivi-stock-pellet)** | Suivi de consommation et de stock de granulés de bois, avec graphiques et alertes de niveau | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=suivi-stock-pellet&category=integration"><img src="https://raw.githubusercontent.com/cyclope205/suivi-stock-pellet/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/suivi-stock-pellet#readme) |
-| **[Programme TNT FR](https://github.com/cyclope205/programme-tnt-fr)** | Carte Lovelace affichant le programme TNT français avec affiches TMDB | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=programme-tnt-fr&category=plugin"><img src="https://raw.githubusercontent.com/cyclope205/programme-tnt-fr/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/programme-tnt-fr#readme) |
-| **[Recettes Express](https://github.com/cyclope205/recettes-express)** | Suivi du frigo/garde-manger avec suggestions de recettes par IA | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=recettes-express&category=integration"><img src="https://raw.githubusercontent.com/cyclope205/recettes-express/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/recettes-express#readme) |
-| **[Sidebar Shortcuts](https://github.com/cyclope205/sidebar-shortcuts)** | Raccourcis personnalisés dans la barre latérale de Home Assistant | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=sidebar-shortcuts&category=plugin"><img src="https://raw.githubusercontent.com/cyclope205/sidebar-shortcuts/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/sidebar-shortcuts#readme) |
-| **[Changelog Traduction](https://github.com/cyclope205/changelog-traduction)** | Traduction automatique du changelog Home Assistant, avec notifications catégorisées | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=changelog-traduction&category=integration"><img src="https://raw.githubusercontent.com/cyclope205/changelog-traduction/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/changelog-traduction#readme) |
-| **[Anniversary Celebration](https://github.com/cyclope205/anniversary-celebration)** | Suivi des anniversaires des personnes vivantes et souvenir des personnes décédées, avec notifications fiables et carte auto-générée | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=anniversary-celebration&category=integration"><img src="https://raw.githubusercontent.com/cyclope205/anniversary-celebration/main/docs/badges/badge-hacs-fr.svg" height="28"></a> | [README](https://github.com/cyclope205/anniversary-celebration#readme) |
+👉 **[Voir mes 6 intégrations sur ma vitrine](https://cyclope205.github.io)** : captures d'écran, statistiques et installation en un clic dans HACS.
 
 ### 🛠️ Avec quoi je bricole
 
@@ -63,14 +56,7 @@ I build custom integrations and cards for **Home Assistant**, designed to be eas
 
 ### 🧩 My projects
 
-| Project | Description | Install | Docs |
-|---|---|---|---|
-| **[Suivi Stock Pellet](https://github.com/cyclope205/suivi-stock-pellet)** | Wood pellet stock & consumption tracker, with charts and low-level alerts | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=suivi-stock-pellet&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/suivi-stock-pellet#readme) |
-| **[Programme TNT FR](https://github.com/cyclope205/programme-tnt-fr)** | Lovelace card showing French TV listings with TMDB posters | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=programme-tnt-fr&category=plugin"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/programme-tnt-fr#readme) |
-| **[Recettes Express](https://github.com/cyclope205/recettes-express)** | Fridge/pantry tracker with AI recipe suggestions | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=recettes-express&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/recettes-express#readme) |
-| **[Sidebar Shortcuts](https://github.com/cyclope205/sidebar-shortcuts)** | Custom shortcuts for the Home Assistant sidebar | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=sidebar-shortcuts&category=plugin"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/sidebar-shortcuts#readme) |
-| **[Changelog Traduction](https://github.com/cyclope205/changelog-traduction)** | Automatic translation of the Home Assistant changelog, with categorized notifications | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=changelog-traduction&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/changelog-traduction#readme) |
-| **[Anniversary Celebration](https://github.com/cyclope205/anniversary-celebration)** | Birthday tracker for the living and in memory of the deceased, with reliable notifications and an auto-building card | <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=cyclope205&repository=anniversary-celebration&category=integration"><img src="https://my.home-assistant.io/badges/hacs_repository.svg" height="28"></a> | [README](https://github.com/cyclope205/anniversary-celebration#readme) |
+👉 **[See my 6 integrations on my showcase](https://cyclope205.github.io)**: screenshots, statistics and one-click install in HACS.
 
 ### ☕ Support
 
