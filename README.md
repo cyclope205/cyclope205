@@ -31,7 +31,7 @@ Je développe des intégrations et cartes personnalisées pour **Home Assistant*
 
 ### 🧩 Mes projets
 
-👉 **[Voir mes 6 intégrations sur ma vitrine](https://cyclope205.github.io)** : captures d'écran, statistiques et installation en un clic dans HACS.
+👉 **[Voir mes 7 intégrations sur ma vitrine](https://cyclope205.github.io)** : captures d'écran, statistiques et installation en un clic dans HACS.
 
 ### 🛠️ Avec quoi je bricole
 
@@ -56,7 +56,7 @@ I build custom integrations and cards for **Home Assistant**, designed to be eas
 
 ### 🧩 My projects
 
-👉 **[See my 6 integrations on my showcase](https://cyclope205.github.io)**: screenshots, statistics and one-click install in HACS.
+👉 **[See my 7 integrations on my showcase](https://cyclope205.github.io)**: screenshots, statistics and one-click install in HACS.
 
 ### ☕ Support
 
