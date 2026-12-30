@@ -31,7 +31,7 @@ Je développe des intégrations et cartes personnalisées pour **Home Assistant*
 
 ### 🧩 Mes projets
 
-👉 **[Voir mes 7 intégrations sur ma vitrine](https://cyclope205.github.io)** : captures d'écran, statistiques et installation en un clic dans HACS.
+👉 **[Voir mes 8 intégrations sur ma vitrine](https://cyclope205.github.io)** : captures d'écran, statistiques et installation en un clic dans HACS.
 
 🤖 **[Mark LVIII FR](https://github.com/cyclope205/Mark-LVIII-FR)** : assistant vocal Jarvis entièrement en français pour Windows, macOS et Linux (fork de FatihMakes/Mark-LVIII).
 
@@ -58,7 +58,7 @@ I build custom integrations and cards for **Home Assistant**, designed to be eas
 
 ### 🧩 My projects
 
-👉 **[See my 7 integrations on my showcase](https://cyclope205.github.io)**: screenshots, statistics and one-click install in HACS.
+👉 **[See my 8 integrations on my showcase](https://cyclope205.github.io)**: screenshots, statistics and one-click install in HACS.
 
 🤖 **[Mark LVIII FR](https://github.com/cyclope205/Mark-LVIII-FR)**: Jarvis voice assistant fully in French for Windows, macOS and Linux (fork of FatihMakes/Mark-LVIII).
 
